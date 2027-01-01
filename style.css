@@ -135,8 +135,8 @@ strong {
    ========================================================================== */
 .hero {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 152px;
-  gap: 36px;
+  grid-template-columns: minmax(0, 1fr) 192px;
+  gap: 40px;
   align-items: center;
   padding-bottom: 36px;
 }
@@ -182,13 +182,13 @@ strong {
 }
 
 .hero-photo {
-  width: 152px;
-  height: 152px;
+  width: 192px;
+  height: 192px;
   border-radius: 10px;
   object-fit: cover;
   object-position: center center;
   border: 1px solid var(--line);
-  box-shadow: 6px 6px 0 var(--frog-tint);
+  box-shadow: 7px 7px 0 var(--frog-tint);
   display: block;
 }
 
@@ -412,8 +412,8 @@ html[lang="zh-CN"] .band-label {
   }
 
   .hero-photo {
-    width: 118px;
-    height: 118px;
+    width: 144px;
+    height: 144px;
   }
 
   .band {

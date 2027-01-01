@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>张星烁 · Xingshuo Zhang</title>
+  <meta name="description" content="张星烁 — 中国人民大学统计学院本科生，高瓴人工智能学院 2027 级直博拟录取。" />
+  <link rel="icon" type="image/png" href="./assets/frog.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,600;0,700;1,400&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400&family=Noto+Sans+SC:wght@400;500;600&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="page">
+    <!-- 左侧栏 -->
+    <aside class="sidebar">
+      <img src="./assets/avatar.jpg?v=2" alt="张星烁" class="avatar" width="760" height="760" />
+
+      <div class="identity">
+        <h1 class="name-en">张星烁</h1>
+        <p class="name-zh">
+          <span>Xingshuo Zhang</span>
+          <img src="./assets/frog.png" alt="" class="frog-mark" width="24" height="24" />
+        </p>
+        <p class="role">高瓴人工智能学院 2027 级直博拟录取</p>
+        <p class="affiliation">中国人民大学</p>
+      </div>
+
+      <!-- 快捷链接 -->
+      <div class="sidebar-links">
+        <a href="mailto:zxs20050309@gmail.com">Email</a>
+        <a href="./assets/Xingshuo_Zhang_CV_ZH.pdf" target="_blank" rel="noopener noreferrer">中文简历</a>
+        <a href="https://arxiv.org/abs/2602.08543" target="_blank" rel="noopener noreferrer">arXiv</a>
+        <a href="https://github.com/KlayZhang05" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="./index.html" class="lang-switch">EN</a>
+      </div>
+
+      <div class="side-block">
+        <h3 class="side-heading">研究方向</h3>
+        <ul class="focus-list">
+          <li>长程搜索智能体</li>
+          <li>轨迹数据合成与后训练</li>
+          <li>Agent 评测基准</li>
+        </ul>
+      </div>
+
+      <div class="side-block">
+        <h3 class="side-heading">动态</h3>
+        <ul class="news-list">
+          <li>
+            <span class="news-date">2026-09</span>
+            <span>拟录取为中国人民大学高瓴人工智能学院 2027 级直博生。</span>
+          </li>
+          <li>
+            <span class="news-date">2026</span>
+            <span>共同一作论文 <a href="https://arxiv.org/abs/2602.08543" target="_blank" rel="noopener noreferrer">GISA</a> 中稿 <span class="highlight">NeurIPS 2026</span>（Evaluations &amp; Datasets Track）。</span>
+          </li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- 右侧正文 -->
+    <main class="main">
+      <!-- 个人简介 -->
+      <section id="bio">
+        <h2>简介</h2>
+        <p>
+          我目前是中国人民大学统计学院数据科学与大数据技术专业本科生（GPA 3.78/4.0，专业排名 3/22），将于 2027 年秋进入中国人民大学高瓴人工智能学院（GSAI）攻读人工智能直博学位。
+        </p>
+        <p>
+          我的研究兴趣主要集中在长程搜索智能体、轨迹数据合成、大模型后训练以及 Agent 评测；职业兴趣偏向大模型智能体算法研发与后训练相关岗位，目前也在寻找 AI Agent 方向的科研实习机会。欢迎通过 <a href="mailto:zxs20050309@gmail.com">zxs20050309@gmail.com</a> 联系交流。
+        </p>
+      </section>
+
+      <!-- 科研与论文 -->
+      <section id="research">
+        <h2>科研与论文</h2>
+        <p class="note">† 表示共同第一作者。</p>
+
+        <div class="item-list">
+          <article>
+            <h3 class="item-title">长程搜索智能体高效轨迹数据合成与后训练</h3>
+            <p class="item-authors"><span class="me">张星烁</span>（独立第一作者）</p>
+            <p class="item-venue">在研 · 拟投稿 SIGIR 2027 · 2026.10 – 至今</p>
+            <p class="item-desc">
+              针对长程搜索 Agent 原始轨迹充斥冗余调用、粗暴删减易割裂推理链与工具依赖的问题，设计「依赖图 + 概率校验」两阶段精简管线批量合成 10K+ SFT 轨迹，并以人机协同盲审金标集验证质量。基于 Qwen3-4B-Thinking 完成长上下文全参 SFT 与基于 verl 的多轮强化学习及过程奖励设计，在 BrowseComp-Plus、DeepSearchQA、xbench 与 GAIA 上使小参数模型以更低开销正面抗衡翻倍体量的开源强基线。
+            </p>
+          </article>
+
+          <article>
+            <h3 class="item-title">GISA: A Benchmark for General Information-Seeking Assistant</h3>
+            <p class="item-authors">
+              Yutao Zhu†, <span class="me">Xingshuo Zhang†</span>, Maosen Zhang†, Jiajie Jin, Liancheng Zhang, Xiaoshuai Song, Kangzhi Zhao, Wencong Zeng, Ruiming Tang, Han Li, Ji-Rong Wen, Zhicheng Dou
+            </p>
+            <p class="item-venue"><span class="highlight">NeurIPS 2026</span>（Evaluations &amp; Datasets Track）· arXiv:2602.08543</p>
+            <p class="item-desc">
+              面向真实开放网络场景的通用信息搜集智能体评测基准，包含 373 道人工构造问题、4 类确定性结构化答案（Item / Set / List / Table）、静态与定期更新（Stable / Live）防污染子集以及每题对应的人类完整搜索轨迹。负责数据构建与质控流程并协调 15 名信息检索方向标注者完成多轮核验；当前最强系统精确匹配率仅为 19.30%。
+            </p>
+            <div class="item-links">
+              <a href="https://arxiv.org/abs/2602.08543" target="_blank" rel="noopener noreferrer">Paper</a>
+              <a href="https://github.com/RUC-NLPIR/GISA" target="_blank" rel="noopener noreferrer">Code</a>
+              <a href="https://huggingface.co/spaces/RUC-NLPIR/GISA-LeaderBoard" target="_blank" rel="noopener noreferrer">Leaderboard</a>
+            </div>
+            <details class="bibtex">
+              <summary>BibTeX</summary>
+              <pre>@inproceedings{zhu2026gisa,
+  title     = {GISA: A Benchmark for General Information-Seeking Assistant},
+  author    = {Zhu, Yutao and Zhang, Xingshuo and Zhang, Maosen and Jin, Jiajie and Zhang, Liancheng and Song, Xiaoshuai and Zhao, Kangzhi and Zeng, Wencong and Tang, Ruiming and Li, Han and Wen, Ji-Rong and Dou, Zhicheng},
+  booktitle = {NeurIPS Evaluations and Datasets Track},
+  year      = {2026}
+}</pre>
+            </details>
+          </article>
+
+          <article>
+            <h3 class="item-title">收钱吧校园外卖推荐系统算法研究</h3>
+            <p class="item-authors">核心贡献者 · 中国人民大学统计学院黄丹阳教授组 × 收钱吧</p>
+            <p class="item-venue">国家级大学生创新训练计划项目 <span class="highlight">（优秀结项）</span> · 2025.03 – 2026.04</p>
+            <p class="item-desc">
+              在 GCL 与协同过滤基线上引入韦布尔分布复购周期分位数特征增强个性化排序；将时间窗口购买组合建模为用户–商品超边并采用子图采样训练，在准确率接近全图（90% vs 91%）的情况下单子图效率提升约 4.9 倍；同时完成基于 LLM 嵌入、kNN 图、MST 扰动、谱聚类与归一化熵的菜品短文本模糊样本识别模块。
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- 项目 -->
+      <section id="projects">
+        <h2>项目</h2>
+        <div class="item-list">
+          <article>
+            <h3 class="item-title">稽闻 JiWen：基于 LangGraph 的可信多智能体舆情分析系统</h3>
+            <p class="item-venue">个人开源项目 · Python, LangGraph, Multi-Agent, Tool Calling, Skills · 2026.04 – 2026.06</p>
+            <p class="item-desc">
+              覆盖微博、小红书、抖音、快手等 10+ 社媒平台的研究型多智能体舆情分析系统。基于 LangGraph Runtime 实现主持 Agent 动态并发编排与 Skills + Tool Set 权限约束，并设计贯穿全流程的证据控制机制，抑制来源虚构与虚假评论幻觉。
+            </p>
+          </article>
+
+          <article>
+            <h3 class="item-title">RepoLattice：CI/CD 管线中的代码智能体幻觉消除</h3>
+            <p class="item-venue">NLP 课程项目 · 2026.12</p>
+            <p class="item-desc">
+              面向 CI/CD 流程中代码智能体容易触发幻觉与静默违反跨模块约定的问题，将轻量级静动态检查与按需读取的自然语言仓库约束卡片结合进代码生成流程，并在 LiteLLM、SGLang、vLLM、Transformers、Pydantic AI、Prefect 和 marimo 七个开源仓库上做了实验验证。
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- 经历与荣誉 -->
+      <section id="honors">
+        <h2>经历与荣誉</h2>
+        <ul class="dated-plain">
+          <li><span class="date">2025 – 至今</span><span>本科生科研助理，<strong>中国人民大学高瓴人工智能学院 RUC-NLPIR 实验室</strong>。</span></li>
+          <li><span class="date">2025 – 2026</span><span>科研实习生，<strong>中国人民大学统计学院黄丹阳教授组</strong>。</span></li>
+          <li><span class="date">2024.08–12</span><span>早期科研实习生，<strong>中国人民大学高瓴人工智能学院 GeWu-Lab</strong>（具身智能）。</span></li>
+          <li><span class="date">2026.05</span><span>国家级大学生创新训练计划项目<span class="highlight">优秀结项</span>。</span></li>
+          <li><span class="date">2024.11</span><span>高教社杯全国大学生数学建模竞赛<span class="highlight">北京赛区一等奖</span>。</span></li>
+          <li><span class="date">2024.05</span><span>美国大学生数学建模竞赛（MCM / COMAP）Honorable Mention。</span></li>
+          <li><span class="date">2024–2025</span><span>中国人民大学三好学生（2024）；本科生学习优秀三等奖学金（2024、2025）；「求是学术」本科优秀论文论坛海报展示（2025）。</span></li>
+        </ul>
+      </section>
+
+      <!-- 技能与其他 -->
+      <section id="misc">
+        <h2>其他</h2>
+        <ul class="plain-list">
+          <li><strong>技术栈：</strong>Python、C/C++、SQL、Git、Linux、Docker；PyTorch、Transformers、verl、LangGraph、ReAct 与 LLM-as-a-Judge 评测；英语 CET-6 596。</li>
+          <li><strong>科研之外：</strong>统计学院足球队主力中锋；喜欢科幻阅读与写作（全国中学生科普科幻作文大赛江苏省二等奖）；曾任学院摄影部干事（拍摄活动 20 余场）、中国人民大学江苏招生组组长助理，并参与中国人民大学「千村百巷」基层调研。</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    最后更新：2027 年 1 月 · 张星烁
+  </footer>
+</body>
+</html>
